@@ -1,0 +1,106 @@
+# ======================================
+# Python
+# ======================================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# ======================================
+# Virtual Environment
+# ======================================
+venv/
+.venv/
+env/
+ENV/
+
+# ======================================
+# IDE
+# ======================================
+.vscode/
+.idea/
+
+# ======================================
+# OS
+# ======================================
+.DS_Store
+Thumbs.db
+
+# ======================================
+# Environment
+# ======================================
+.env
+.env.*
+
+# ======================================
+# Raw datasets
+# ======================================
+Dataset/
+dataset/
+datasets/
+
+*.xpt
+*.XPT
+*.sas7bdat
+
+# ======================================
+# Large generated datasets
+# ======================================
+results/merged_dataset.csv
+results/clean_dataset.csv
+results/ml_dataset.csv
+results/ml_dataset_imputed.csv
+results/ml_dataset_final.csv
+results/encoded_dataset.csv
+
+results/X_train.csv
+results/X_test.csv
+results/y_train.csv
+results/y_test.csv
+
+results/temporal/X_development_2023.csv
+results/temporal/X_temporal_2024.csv
+results/temporal/y_development_2023.csv
+results/temporal/y_temporal_2024.csv
+
+# Additional generated artifacts that should stay local
+Dataset/
+results/models/
+results/predictions/
+results/figures/
+results/reports/
+results/explainability/
+results/subgroup/
+results/reproducibility/
+results/final_report/
+results/audit/
+
+# ======================================
+# Trained models
+# ======================================
+results/models/
+
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.h5
+*.pt
+*.pth
+
+# ======================================
+# CatBoost
+# ======================================
+catboost_info/
+
+# ======================================
+# Cache
+# ======================================
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ======================================
+# Logs
+# ======================================
+*.log
